@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS Mole Cleaner"
+  short_description: "Analyze and safely clean macOS storage with Mole CLI"
+  default_prompt: "Use $macos-mole-cleaner to analyze and safely reclaim disk space on my Mac."
